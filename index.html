@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>천호누룽지통닭구이 | 성내동 누룽지통닭 · 메뉴 · 오시는 길 · 전화 예약</title>
-<meta name="description" content="270℃에서 한 시간 반, 300℃ 돌판 위 고소한 누룽지. 서울 강동구 천호옛14길 35 천호누룽지통닭구이. 메뉴와 가격, 오시는 길, 전화 예약 02-474-9279.">
+<title>천호누룽지통닭구이 | 성내동 누룽지통닭 · 메뉴 · 오시는 길</title>
+<meta name="description" content="270℃에서 한 시간 반, 300℃ 돌판 위 고소한 누룽지. 서울 강동구 천호옛14길 35 천호누룽지통닭구이. 메뉴와 가격, 오시는 길, 전화 02-474-9279.">
 <meta property="og:title" content="천호누룽지통닭구이 · 정직한 시간과 온도, 골든타임의 통닭">
-<meta property="og:description" content="성내동 누룽지통닭구이. 메뉴 보기, 길찾기, 전화 예약 02-474-9279">
+<meta property="og:description" content="성내동 누룽지통닭구이. 메뉴 보기, 길찾기, 전화 02-474-9279">
 <meta property="og:image" content="https://lkj100209-beep.github.io/cheonho-chicken/table-spread.jpg">
 <meta property="og:url" content="https://lkj100209-beep.github.io/cheonho-chicken/">
 <meta property="og:type" content="website">
@@ -144,6 +144,20 @@ section{padding:130px 0}
 .proc p{font-size:15px;color:var(--muted)}
 .proc figure:nth-child(even){margin-top:48px}
 
+/* half menu */
+.half-head{margin:80px 0 28px}
+.half-head h3{font-size:clamp(26px,2.6vw,36px);font-weight:900}
+.half-head small{font-family:var(--sans);font-size:15px;font-weight:500;color:var(--muted);margin-left:10px}
+.halves{display:grid;grid-template-columns:repeat(5,1fr);gap:20px}
+.hcard .ph{display:block;width:100%;padding:0;border:0;cursor:zoom-in;overflow:hidden;aspect-ratio:4/3;background:var(--ink)}
+.hcard .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.hcard:hover .ph img{transform:scale(1.05)}
+.hcard{display:flex;flex-direction:column}
+.hcard .card-body{flex:1;display:flex;flex-direction:column}
+.hcard h3{font-size:18px}
+.hcard p{min-height:0}
+.hcard .price{margin-top:auto;padding-top:14px}
+
 /* gallery */
 .gallery{background:var(--ink);color:#fff}
 .gallery .sec-head p{color:rgba(255,255,255,.7)}
@@ -179,6 +193,13 @@ section{padding:130px 0}
 .reserve .wrap{position:relative}
 .reserve h2{font-family:var(--serif);font-weight:900;font-size:clamp(34px,4.6vw,62px);line-height:1.25;margin:18px 0 18px}
 .reserve p{opacity:.8;font-size:17px}
+.nw{white-space:nowrap}
+.whys{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:56px;text-align:left}
+.why{background:rgba(29,19,12,.72);border:1px solid rgba(233,196,138,.22);border-radius:6px;padding:30px 28px;backdrop-filter:blur(4px)}
+.why b{font-family:var(--serif);color:var(--gold);font-size:30px}
+.why h3{font-size:20px;margin:10px 0 8px}
+.why p{font-size:15px;opacity:.8}
+.why-cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:48px}
 .reserve .tel{display:inline-block;margin-top:40px;font-family:var(--serif);font-weight:900;font-size:clamp(36px,5vw,64px);color:var(--gold);border-bottom:2px solid rgba(233,196,138,.4);transition:.2s}
 .reserve .tel:hover{border-color:var(--gold)}
 .reserve .hint{margin-top:18px;font-size:14px;opacity:.65}
@@ -203,6 +224,7 @@ footer{background:#1d130c;color:rgba(255,255,255,.75);padding:72px 0;font-size:1
   .cards{grid-template-columns:repeat(2,1fr)}
   .story-grid,.porridge-grid,.visit-grid,.extra,.foot{grid-template-columns:1fr;gap:44px}
   .proc{grid-template-columns:repeat(2,1fr)}
+  .halves{grid-template-columns:repeat(3,1fr)}
   .masonry{columns:2}
 }
 @media (max-width:820px){
@@ -214,6 +236,9 @@ footer{background:#1d130c;color:rgba(255,255,255,.75);padding:72px 0;font-size:1
   section{padding:90px 0}
   .sec-head{margin-bottom:44px}
   .proc{gap:16px}
+  .whys{grid-template-columns:1fr;gap:14px;margin-top:36px}
+  .reserve h2{font-size:28px}
+  .why{padding:24px 22px}
   .proc figure:nth-child(even){margin-top:28px}
   .proc .n{font-size:32px;margin:14px 0 4px}
   .proc h3{font-size:16px}
@@ -236,6 +261,8 @@ footer{background:#1d130c;color:rgba(255,255,255,.75);padding:72px 0;font-size:1
   .card p{display:none}
   .price{font-size:16px;margin-top:6px}
   .temps{grid-template-columns:1fr}
+  .halves{grid-template-columns:1fr 1fr;gap:14px}
+  .half-head small{display:block;margin:6px 0 0}
   .info dl{grid-template-columns:84px 1fr}
   .box{padding:26px 22px}
   .links{grid-template-columns:1fr}
@@ -249,7 +276,7 @@ footer{background:#1d130c;color:rgba(255,255,255,.75);padding:72px 0;font-size:1
 <header id="top">
   <div class="wrap nav">
     <a class="logo" href="#top" aria-label="천호누룽지통닭구이 처음으로">
-      <span class="logo-mark">천</span>
+      
       <span class="logo-name">천호누룽지통닭구이<small>CHEONHO NURUNGJI CHICKEN</small></span>
     </a>
     <nav class="menu" aria-label="주 메뉴">
@@ -258,7 +285,7 @@ footer{background:#1d130c;color:rgba(255,255,255,.75);padding:72px 0;font-size:1
       <a href="#menu">메뉴</a>
       <a href="#gallery">사진</a>
       <a href="#visit">오시는 길</a>
-      <a class="btn btn-gold" href="tel:024749279">전화 예약</a>
+      <a class="btn btn-gold" href="tel:024749279">전화</a>
     </nav>
   </div>
 </header>
@@ -271,7 +298,7 @@ footer{background:#1d130c;color:rgba(255,255,255,.75);padding:72px 0;font-size:1
       <p class="lead">270℃에서 한 시간 반, 가장 맛있어지는 순간을 기다립니다. 300℃ 돌판 위에서 고소하게 눌어붙는 누룽지까지, 마지막 한 입까지 맛있게.</p>
       <div class="hero-cta">
         <a class="btn btn-gold" href="#menu">메뉴 보기</a>
-        <a class="btn btn-line" href="tel:024749279">전화 예약 02-474-9279</a>
+        <a class="btn btn-line" href="tel:024749279">전화 02-474-9279</a>
       </div>
       <div class="hero-meta">
         <div><b>평일</b>17:30 – 22:30</div>
@@ -372,31 +399,15 @@ footer{background:#1d130c;color:rgba(255,255,255,.75);padding:72px 0;font-size:1
         <article class="card rv" data-c="hot"><figure><img src="hot-steam.webp" alt="누룽지 매워죽겠닭" loading="lazy"></figure><div class="card-body"><span class="no">08 · HOT</span><h3>누룽지 매워죽겠닭</h3><p>강렬한 매운 양념으로 화끈하게.</p><div class="price">28,000<small>원</small></div><button type="button" class="real" data-src="real-hot.jpg" data-cap="누룽지 매워죽겠닭 · 매장에서 찍은 실제 사진">실제 사진 보기</button></div></article>
       </div>
 
-      <div class="extra">
-        <div class="box rv">
-          <h3>반반 메뉴 (한 마리)</h3>
-          <p class="sub">한 마리로 두 가지 맛을 즐겨 보세요.</p>
-          <ul class="list">
-            <li><span>누룽지 통닭 / 양념</span><span>26,000원</span></li>
-            <li><span>누룽지 파닭 / 양념</span><span>28,000원</span></li>
-            <li><span>누룽지 치즈콘닭 / 양념</span><span>30,000원</span></li>
-            <li><span>누룽지 치즈콘닭 / 매운양념</span><span>31,000원</span></li>
-            <li><span>누룽지 모듬닭 / 매운소스 (파 · 치즈콘 · 매운양념)</span><span>33,000원</span></li>
-          </ul>
-        </div>
-        <div class="box rv">
-          <h3>추가 · 음료</h3>
-          <p class="sub">함께 곁들이면 더 맛있어요.</p>
-          <ul class="list">
-            <li><span>매운소스</span><span>2,000원</span></li>
-            <li><span>콜라 · 사이다 · 제로콜라 (500ml)</span><span>2,000원</span></li>
-            <li><span>치킨무</span><span>1,000원</span></li>
-            <li><span>열무김치</span><span>1,000원</span></li>
-            <li><span>양념소스 · 겨자소스</span><span>500원</span></li>
-          </ul>
-        </div>
+      <div class="half-head rv"><h3 class="serif">반반 메뉴 <small>한 마리로 두 가지 맛</small></h3></div>
+      <div class="halves">
+        <article class="card hcard rv"><button type="button" class="ph" data-src="half-original-sauce.jpg" data-cap="누룽지 통닭 / 양념 (한 마리)"><img src="half-original-sauce.jpg" alt="누룽지 통닭 / 양념 반반 메뉴" loading="lazy"></button><div class="card-body"><span class="no">HALF & HALF · 01</span><h3>누룽지 통닭 / 양념</h3><p>담백한 통닭과 달콤한 양념을 반반씩.</p><div class="price">26,000<small>원</small></div></div></article>
+        <article class="card hcard rv"><button type="button" class="ph" data-src="half-greenonion-sauce.jpg" data-cap="누룽지 파닭 / 양념 (한 마리)"><img src="half-greenonion-sauce.jpg" alt="누룽지 파닭 / 양념 반반 메뉴" loading="lazy"></button><div class="card-body"><span class="no">HALF & HALF · 02</span><h3>누룽지 파닭 / 양념</h3><p>아삭한 파채와 양념을 한 판에.</p><div class="price">28,000<small>원</small></div></div></article>
+        <article class="card hcard rv"><button type="button" class="ph" data-src="half-cheese-sauce.jpg" data-cap="누룽지 치즈콘닭 / 양념 (한 마리)"><img src="half-cheese-sauce.jpg" alt="누룽지 치즈콘닭 / 양념 반반 메뉴" loading="lazy"></button><div class="card-body"><span class="no">HALF & HALF · 03</span><h3>누룽지 치즈콘닭 / 양념</h3><p>고소한 치즈콘과 달콤한 양념.</p><div class="price">30,000<small>원</small></div></div></article>
+        <article class="card hcard rv"><button type="button" class="ph" data-src="half-cheese-hot.jpg" data-cap="누룽지 치즈콘닭 / 매운양념 (한 마리)"><img src="half-cheese-hot.jpg" alt="누룽지 치즈콘닭 / 매운양념 반반 메뉴" loading="lazy"></button><div class="card-body"><span class="no">HALF & HALF · 04</span><h3>누룽지 치즈콘닭 / 매운양념</h3><p>치즈콘에 매콤한 양념을 곁들여.</p><div class="price">31,000<small>원</small></div></div></article>
+        <article class="card hcard rv"><button type="button" class="ph" data-src="half-assorted-hot.jpg" data-cap="누룽지 모듬닭 / 매운소스 (한 마리)"><img src="half-assorted-hot.jpg" alt="누룽지 모듬닭 / 매운소스 반반 메뉴" loading="lazy"></button><div class="card-body"><span class="no">HALF & HALF · 05</span><h3>누룽지 모듬닭 / 매운소스</h3><p>파채, 치즈콘, 매운소스를 한 번에.</p><div class="price">33,000<small>원</small></div></div></article>
       </div>
-      <p class="menu-note">메뉴 사진은 매장에서 찍은 사진을 보정한 이미지예요. "실제 사진 보기"를 누르면 보정 전 매장 사진을 볼 수 있어요. 가격과 메뉴 구성은 매장 사정에 따라 바뀔 수 있어요. 궁금한 점은 02-474-9279로 전화 주세요.</p>
+      <p class="menu-note">메뉴 사진은 매장에서 찍은 사진을 보정한 이미지예요. "실제 사진 보기"를 누르면 보정 전 매장 사진을 볼 수 있어요. 닭고기는 국내산을 써요. 가격과 메뉴 구성은 매장 사정에 따라 바뀔 수 있어요.</p>
     </div>
   </section>
 
@@ -435,7 +446,7 @@ footer{background:#1d130c;color:rgba(255,255,255,.75);padding:72px 0;font-size:1
           <dl>
             <dt>주소</dt><dd>서울 강동구 천호옛14길 35, 1층<small>지번: 성내동 12-25</small></dd>
             <dt>영업시간</dt><dd>평일 17:30 – 22:30<br>주말 17:00 – 22:30</dd>
-            <dt>전화</dt><dd><a href="tel:024749279"><b>02-474-9279</b></a><small>예약은 전화로 받아요.</small></dd>
+            <dt>전화</dt><dd><a href="tel:024749279"><b>02-474-9279</b></a><small>포장 주문과 문의는 전화로 받아요.</small></dd>
             <dt>지하철</dt><dd>천호역 6번 출구에서 걸어서 4분</dd>
             <dt>주차</dt><dd>가게 주차는 어려워요.<small>근처 공영주차장(유료)을 이용해 주세요.</small></dd>
             <dt>웨이팅</dt><dd>입구 태블릿으로 등록해 주세요.<small>호출 후 10분 안에 들어오지 않으면 자동으로 취소돼요.</small></dd>
@@ -456,13 +467,23 @@ footer{background:#1d130c;color:rgba(255,255,255,.75);padding:72px 0;font-size:1
     </div>
   </section>
 
-  <section class="reserve" id="reserve">
-    <div class="wrap rv">
-      <span class="eyebrow">Reservation</span>
-      <h2>예약은 전화 한 통이면 돼요.</h2>
-      <p>날짜, 시간, 인원을 말씀해 주세요. 포장 주문도 전화로 받아요.</p>
-      <a class="tel" href="tel:024749279">02-474-9279</a>
-      <p class="hint">휴대폰에서 번호를 누르면 바로 전화가 걸려요.</p>
+  <section class="reserve" id="why">
+    <div class="wrap">
+      <div class="rv">
+        <span class="eyebrow">Why Cheonho</span>
+        <h2><span class="nw">이 맛은 가게에서</span> <span class="nw">드셔야 제대로 알아요.</span></h2>
+        <p>배달로는 다 담을 수 없는 것들이 있어요.</p>
+      </div>
+      <div class="whys">
+        <div class="why rv"><b>01</b><h3>끝까지 지글지글, 돌판 누룽지</h3><p>300℃ 돌판이 식탁 위에서도 계속 뜨거워요. 마지막 한 입까지 바닥 누룽지가 바삭하게 눌어요.</p></div>
+        <div class="why rv"><b>02</b><h3>앉자마자 나오는 식전 닭죽</h3><p>따뜻한 닭죽과 열무김치가 먼저 나와요. 절구에 깨를 직접 갈아 넣는 재미는 가게에서만 누릴 수 있어요.</p></div>
+        <div class="why rv"><b>03</b><h3>갓 구운 통닭이 바로</h3><p>270℃ 로티세리에서 통닭이 쉬지 않고 돌아가요. 국내산 닭을 염지 없이, 기름 없이 구워 금방 상에 올려요.</p></div>
+      </div>
+      <div class="why-cta rv">
+        <a class="btn btn-gold" href="https://map.naver.com/p/entry/place/38654169" target="_blank" rel="noopener">길찾기</a>
+        <a class="btn btn-line" href="tel:024749279">전화 02-474-9279</a>
+      </div>
+      <p class="hint rv">저녁엔 줄이 있을 수 있어요. 오시면 입구 태블릿에 웨이팅을 먼저 등록해 주세요.</p>
     </div>
   </section>
 </main>
@@ -470,7 +491,7 @@ footer{background:#1d130c;color:rgba(255,255,255,.75);padding:72px 0;font-size:1
 <footer>
   <div class="wrap foot">
     <div>
-      <a class="logo" href="#top"><span class="logo-mark">천</span><span class="logo-name" style="color:#fff">천호누룽지통닭구이<small>CHEONHO NURUNGJI CHICKEN</small></span></a>
+      <a class="logo" href="#top"><span class="logo-name" style="color:#fff">천호누룽지통닭구이<small>CHEONHO NURUNGJI CHICKEN</small></span></a>
       <p style="margin-top:22px">서울 강동구 천호옛14길 35, 1층 · 02-474-9279<br>평일 17:30 – 22:30 · 주말 17:00 – 22:30</p>
       <p class="copy">© 2026 천호누룽지통닭구이. 사진: 천호누룽지통닭구이 제공.</p>
     </div>
@@ -487,7 +508,7 @@ footer{background:#1d130c;color:rgba(255,255,255,.75);padding:72px 0;font-size:1
 
 <nav class="mbar" aria-label="빠른 메뉴">
   <a href="#menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h10"/></svg>메뉴</a>
-  <a class="main" href="tel:024749279"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.8 2z"/></svg>전화 예약</a>
+  <a class="main" href="tel:024749279"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.8 2z"/></svg>전화</a>
   <a href="https://map.naver.com/p/entry/place/38654169" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>길찾기</a>
 </nav>
 
@@ -505,7 +526,7 @@ document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{
   document.querySelectorAll('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));
   const f=b.dataset.f;
-  document.querySelectorAll('.card').forEach(c=>c.classList.toggle('hide',f!=='all'&&c.dataset.c!==f));
+  document.querySelectorAll('.cards .card').forEach(c=>c.classList.toggle('hide',f!=='all'&&c.dataset.c!==f));
 }));
 
 // lightbox
